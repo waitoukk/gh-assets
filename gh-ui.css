@@ -1181,3 +1181,89 @@ p.gh-file__hint{margin:10px 0 0}
   .gh-p.legal table{font-size:13px}
   .gh-p.legal th,.gh-p.legal td{padding:9px 10px}
 }
+
+/* ============ portfolio v2: parallax floating ============ */
+.gh-p.pf2-page{background:#f6f5f3}
+.pf2{
+  position:relative;height:min(96vh,940px);min-height:620px;
+  overflow:hidden;background:#f6f5f3;
+  display:flex;align-items:center;justify-content:center;
+}
+.pf2-stage{position:absolute;inset:0;pointer-events:none}
+.pf2-el{
+  position:absolute;margin:0;
+}
+.pf2-el img{
+  display:block;width:100%;height:100%;object-fit:cover;border-radius:12px;
+  box-shadow:0 26px 48px -26px rgba(23,23,23,.42);
+  background:#e7e5e2;
+  transition:transform .35s cubic-bezier(.22,.9,.3,1),box-shadow .35s ease;
+}
+/* sizes taken from the reference: a few small, a few tall, one wide */
+.pf2-el--sm img{width:clamp(64px,7vw,108px);height:clamp(64px,7vw,108px)}
+.pf2-el--md img{width:clamp(88px,10vw,150px);height:clamp(88px,10vw,150px)}
+.pf2-el--tall img{width:clamp(110px,13vw,190px);height:clamp(150px,18vw,260px)}
+.pf2-el--wide img{width:clamp(140px,17vw,260px);height:clamp(140px,17vw,260px)}
+to{opacity:1}
+}
+.pf2-copy{position:relative;z-index:3;text-align:center;padding:0 24px;pointer-events:none}
+.pf2-copy{position:relative;z-index:3;text-align:center;padding:0 24px;pointer-events:none}
+.pf2-copy h1{
+  margin:0;font-size:clamp(58px,10.5vw,156px);line-height:.9;letter-spacing:-.05em;font-weight:600;color:#171717;
+}
+.pf2-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  margin-top:30px;padding:11px 26px;border-radius:999px;
+  background:#fff;color:#171717;border:1px solid #e2e1df;
+  font-size:13.5px;font-weight:500;letter-spacing:.01em;text-decoration:none;
+  box-shadow:0 10px 24px -16px rgba(23,23,23,.5);
+  pointer-events:auto;
+  transition:transform .25s cubic-bezier(.22,.9,.3,1),box-shadow .25s ease,border-color .25s ease;
+}
+.pf2-btn:hover{transform:scale(1.06);box-shadow:0 16px 30px -18px rgba(23,23,23,.6);border-color:#cfcecc}@media (max-width:900px){
+  .pf2{height:min(78vh,620px);min-height:480px}
+  .pf2-el--tall img,.pf2-el--wide img{width:clamp(96px,26vw,150px);height:clamp(120px,32vw,190px)}
+  .pf2-el--md img{width:clamp(70px,20vw,110px);height:clamp(70px,20vw,110px)}
+  .pf2-el--sm img{width:clamp(52px,15vw,80px);height:clamp(52px,15vw,80px)}
+  .pf2-hint{display:none}
+}
+@media (prefers-reduced-motion: reduce){
+  .pf2-el{animation:none;opacity:1}
+  .pf2-el img,.pf2-btn{transition:none}
+}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+
+/* ============ portfolio v2: masonry gallery ============ */
+.mz-band{background:#fff;padding:72px 0 96px}
+.mz-wrap{width:min(1320px,100%);margin:0 auto;padding:0 24px}
+.mz{columns:1;column-gap:20px}
+@media (min-width:680px){ .mz{columns:2} }
+@media (min-width:1024px){ .mz{columns:3} }
+@media (min-width:1400px){ .mz{columns:4} }
+.mz__item{
+  display:inline-block;width:100%;vertical-align:top;   /* stops block margins collapsing in columns */
+  break-inside:avoid;-webkit-column-break-inside:avoid;
+  margin:0;padding:0;
+  border-bottom:20px solid transparent;   /* a border always adds height — no collapsing, no fragmentation trimming */
+  opacity:0;transform:translateY(28px) scale(.97);
+  transition:opacity .55s ease,transform .55s cubic-bezier(.22,.9,.3,1);
+}
+.mz__item.is-in{opacity:1;transform:none}
+.mz__card{
+  position:relative;border-radius:12px;overflow:hidden;background:#ececea;
+  box-shadow:0 0 0 1px rgba(23,23,23,.07), 0 10px 24px -18px rgba(23,23,23,.5);   /* hairline defines the edge between photos */
+  transform-style:preserve-3d;
+  transition:box-shadow .3s ease;
+}
+.mz__card img{display:block;width:100%;height:auto;object-fit:cover}
+.mz__item:hover .mz__card{box-shadow:0 0 0 1px rgba(23,23,23,.10), 0 26px 48px -22px rgba(23,23,23,.55)}
+@media (prefers-reduced-motion: reduce){
+  .mz__item{opacity:1;transform:none;transition:none}
+  .mz__card{transition:none}
+}
+
+/* category cards: "fit" variant shows the whole product photo instead of cropping it */
+.cats.cats--fit .cat__media{aspect-ratio:4/3;background:#fff;display:flex;align-items:center;justify-content:center;padding:10px}
+.cats.cats--fit .cat__media img{object-fit:contain;width:100%;height:100%}
+@media (max-width:640px){ .cats.cats--fit .cat__media{padding:6px} }
