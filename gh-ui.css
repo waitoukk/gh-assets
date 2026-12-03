@@ -1200,10 +1200,10 @@ p.gh-file__hint{margin:10px 0 0}
   transition:transform .35s cubic-bezier(.22,.9,.3,1),box-shadow .35s ease;
 }
 /* sizes taken from the reference: a few small, a few tall, one wide */
-.pf2-el--sm img{width:clamp(64px,7vw,108px);height:auto}
-.pf2-el--md img{width:clamp(88px,10vw,150px);height:auto}
-.pf2-el--tall img{width:clamp(110px,13vw,190px);height:auto}
-.pf2-el--wide img{width:clamp(140px,17vw,260px);height:auto}
+.pf2-el--sm img{width:clamp(83px,9vw,140px);height:auto}
+.pf2-el--md img{width:clamp(114px,13vw,195px);height:auto}
+.pf2-el--tall img{width:clamp(143px,17vw,247px);height:auto}
+.pf2-el--wide img{width:clamp(182px,22vw,338px);height:auto}
 to{opacity:1}
 }
 .pf2-copy{position:relative;z-index:3;text-align:center;padding:0 24px;pointer-events:none}
@@ -1222,9 +1222,9 @@ to{opacity:1}
 }
 .pf2-btn:hover{transform:scale(1.06);box-shadow:0 16px 30px -18px rgba(23,23,23,.6);border-color:#cfcecc}@media (max-width:900px){
   .pf2{height:min(78vh,620px);min-height:480px}
-  .pf2-el--tall img,.pf2-el--wide img{width:clamp(96px,26vw,150px);height:auto}
-  .pf2-el--md img{width:clamp(70px,20vw,110px);height:auto}
-  .pf2-el--sm img{width:clamp(52px,15vw,80px);height:auto}
+  .pf2-el--tall img,.pf2-el--wide img{width:clamp(125px,34vw,195px);height:auto}
+  .pf2-el--md img{width:clamp(91px,26vw,143px);height:auto}
+  .pf2-el--sm img{width:clamp(68px,20vw,104px);height:auto}
   .pf2-hint{display:none}
 }
 @media (prefers-reduced-motion: reduce){
