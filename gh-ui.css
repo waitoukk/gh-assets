@@ -1246,9 +1246,11 @@ html{scroll-behavior:smooth}
   break-inside:avoid;-webkit-column-break-inside:avoid;
   margin:0;padding:0;
   border-bottom:20px solid transparent;   /* a border always adds height — no collapsing, no fragmentation trimming */
-  opacity:0;transform:translateY(28px) scale(.97);
   transition:opacity .55s ease,transform .55s cubic-bezier(.22,.9,.3,1);
 }
+/* hidden-by-default only once the gallery script has taken over, so the grid is
+   never invisible when JS is delayed or blocked (LiteSpeed delays JS on first paint) */
+.mz[data-mz-js] .mz__item{opacity:0;transform:translateY(28px) scale(.97)}
 .mz__item.is-in{opacity:1;transform:none}
 .mz__card{
   position:relative;border-radius:12px;overflow:hidden;background:#ececea;
