@@ -1237,7 +1237,7 @@ html{scroll-behavior:smooth}
 /* ============ portfolio v2: masonry gallery ============ */
 .mz-band{background:#fff;padding:72px 0 96px}
 .mz-wrap{width:min(1320px,100%);margin:0 auto;padding:0 24px}
-.mz{columns:1;column-gap:20px}
+.mz{columns:2;column-gap:14px}   /* phones: two tiles per row */
 @media (min-width:680px){ .mz{columns:2} }
 @media (min-width:1024px){ .mz{columns:3} }
 @media (min-width:1400px){ .mz{columns:4} }
@@ -1275,14 +1275,12 @@ html{scroll-behavior:smooth}
 /* portfolio hero: fewer floating tiles on narrow screens so nothing is clipped */
 @media (max-width: 980px){ .pf2-el:nth-child(n+7){ display:none } }
 @media (max-width: 700px){ .pf2-el:nth-child(n+6){ display:none } }
-@media (max-width: 520px){
-  .pf2-el:nth-child(n+5){ display:none }
-  .pf2-el--wide,.pf2-el--tall{ display:none }
-  /* three tiles: two on top, one under the title, nothing overlapping */
-  .pf2-el:nth-child(1){ top:8%  !important; left:6%  !important }
-  .pf2-el:nth-child(2){ top:10% !important; left:52% !important }
-  .pf2-el:nth-child(4){ top:66% !important; left:28% !important }
-  .pf2-el--sm img{ width:92px !important }
-  .pf2-el--md img{ width:126px !important }
+/* phones: hero is type only — the gallery carries the images */
+@media (max-width: 640px){
+  .pf2-el{ display:none }
+  .pf2{ height:auto; min-height:0; padding:64px 0 72px }
+  .pf2-copy h1{ font-size:clamp(44px,13vw,72px) }
+  .pf2-btn{ margin-top:22px }
+  .mz-band{ padding:32px 0 56px }
+  .mz-wrap{ padding:0 16px }
 }
-@media (max-width: 520px){ .pf2{ height:min(70vh,540px); min-height:440px } }
