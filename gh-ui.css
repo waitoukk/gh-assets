@@ -1265,7 +1265,7 @@ html{scroll-behavior:smooth}
 
 /* category cards: "fit" variant shows the whole product photo instead of cropping it */
 .gh-p .cats.cats--fit{grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 22px}
-.gh-p .cats.cats--fit .cat__media{aspect-ratio:4/3;background:#fff;display:flex;align-items:center;justify-content:center;padding:10px}
+.gh-p .cats.cats--fit .cat__media{aspect-ratio:1/1;background:#fff;display:flex;align-items:center;justify-content:center;padding:10px}
 .gh-p .cats.cats--fit .cat__media img{object-fit:contain;width:100%;height:100%}
 @media (max-width:1180px){ .gh-p .cats.cats--fit{grid-template-columns:repeat(3,minmax(0,1fr))} }
 @media (max-width:860px){ .gh-p .cats.cats--fit{grid-template-columns:repeat(2,minmax(0,1fr))} }
