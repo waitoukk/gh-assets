@@ -1291,3 +1291,8 @@ html{scroll-behavior:smooth}
   .mz__card{ width:100% }
   .mz__card img{ width:100%; height:auto; max-width:100% }
 }
+
+/* ============ PDP gallery: smaller thumbnails, single row ============ */
+.gh-p .pdp__thumbs{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;grid-template-columns:none}
+.gh-p .pdp__thumbs button{width:88px;height:88px;flex:0 0 auto;border-radius:8px}
+@media (max-width:640px){ .gh-p .pdp__thumbs button{width:64px;height:64px} }
