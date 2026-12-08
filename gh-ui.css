@@ -1293,6 +1293,6 @@ html{scroll-behavior:smooth}
 }
 
 /* ============ PDP gallery: smaller thumbnails, single row ============ */
-.gh-p .pdp__thumbs{display:flex;flex-wrap:wrap;justify-content:flex-start;align-content:flex-start;gap:8px;margin-top:10px;grid-template-columns:none}
-.gh-p .pdp__thumbs button{width:72px;height:72px;flex:0 0 auto;border-radius:8px}
-@media (max-width:640px){ .gh-p .pdp__thumbs button{width:64px;height:64px} }
+.gh-p .pdp__gallery .pdp__thumbs{display:flex;flex-wrap:wrap;justify-content:flex-start;align-content:flex-start;gap:8px;margin-top:12px;grid-template-columns:none}
+.gh-p .pdp__gallery .pdp__thumbs button{width:72px;height:72px;flex:0 0 auto;border-radius:8px}
+@media (max-width:640px){ .gh-p .pdp__gallery .pdp__thumbs button{width:60px;height:60px} }
